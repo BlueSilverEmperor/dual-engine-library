@@ -1,5 +1,9 @@
 # Smart Library Book Inventory & Due-Date Tracker
 
+## Live Deployment
+
+- **Deployed App:** [https://dual-engine-library.vercel.app](https://dual-engine-library.vercel.app)
+
 .\library_app.exe -> executes the application
 
 
